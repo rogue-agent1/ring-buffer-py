@@ -1,2 +1,5 @@
 # ring-buffer-py
-Zero-dependency Python implementation.
+
+Fixed-size ring buffer
+
+Zero-dependency Python. Stdlib only.
